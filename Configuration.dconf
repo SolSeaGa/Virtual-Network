@@ -13,7 +13,7 @@ dns-server = system, 223.5.5.5, 119.29.29.29
 # 加密 DNS 服务器
 encrypted-dns-server = quic://223.5.5.5, h3://223.5.5.5/dns-query, https://223.5.5.5/dns-query
 # DNS 劫持（强制接管指定 DNS 的 53 端口请求）
-hijack-dns = *:53
+hijack-dns = 8.8.8.8:53, 8.8.4.4:53
 
 # 直连策略的默认测试 URL
 internet-test-url = http://connectivitycheck.platform.hicloud.com/generate_204
@@ -34,40 +34,38 @@ show-error-page-for-reject = true
 udp-policy-not-supported-behaviour = reject
 
 # HTTP 代理监听地址及端口
-# http-listen = 0.0.0.0:8989
+http-listen = 0.0.0.0:8989
 # SOCKS5 代理监听地址及端口
-# socks5-listen = 0.0.0.0:9898
+socks5-listen = 0.0.0.0:9898
 
 [Ponte]
 server-proxy-name= HK
 client-proxy-name= HK
 
 [Rule]
-# 广告拦截
-# DOMAIN-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/AD-Blocking.list,REJECT
-
 # 人工智能
 RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Intelligence/AI-China.list,DIRECT
 RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Intelligence/AI-Google.list,JP
-RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Intelligence/AI.list,Intelligence
+RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Intelligence/AI.list,AI
 # Apple Inc.
 RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/Apple-APNS.list,APNs
 RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/Apple.list,Apple
 
 # 游戏规则
-RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Arcade.list,Arcade
+RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Gaming/Download.list,DIRECT
+RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Gaming/Platform.list,Gaming
 
-# 自定义 App 规则
-# Speedtest
-RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/App/Speedtest.list,DIRECT,extended-matching
-# Telegram
-RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/App/Telegram.list,Proxy
-# TikTok
-RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/App/TikTok.list,TW
+# 自定义规则
 # PayPal
 RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/App/PayPal.list,US
 # Ultra Mobile
 RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/App/Ultra-Mobile.list,US
+# TikTok
+RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/App/TikTok.list,TW
+# Telegram
+RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/App/Telegram.list,Proxy
+# NVIDIA
+RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/App/NVIDIA.list,DIRECT
 
 # 国际流媒体
 RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Global-Streaming.list,Streaming
