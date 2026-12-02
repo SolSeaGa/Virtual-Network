@@ -1,25 +1,3 @@
-# NAME: Twitch
-DOMAIN-SUFFIX,ext-twitch.tv
-DOMAIN-SUFFIX,jtvnw.net
-DOMAIN-SUFFIX,live-video.net
-DOMAIN-SUFFIX,ttvnw.net
-DOMAIN-SUFFIX,twitch-ext.rootonline.de
-DOMAIN-SUFFIX,twitch.tv
-DOMAIN-SUFFIX,twitchcdn.net
-DOMAIN-SUFFIX,twitchsvc.net
-IP-CIDR,103.53.48.0/23,no-resolve
-IP-CIDR,185.42.204.0/22,no-resolve
-IP-CIDR,192.108.239.0/24,no-resolve
-IP-CIDR,192.16.64.0/21,no-resolve
-IP-CIDR,199.9.248.0/21,no-resolve
-IP-CIDR,23.160.0.0/24,no-resolve
-IP-CIDR,45.113.128.0/22,no-resolve
-IP-CIDR,52.223.192.0/20,no-resolve
-IP-CIDR,52.223.208.0/21,no-resolve
-IP-CIDR,52.223.224.0/19,no-resolve
-IP-CIDR,99.181.64.0/18,no-resolve
-IP-CIDR6,2402:2a80::/32,no-resolve
-
 ## 🌍 GlobalMedia
 ## > AbemaTV
 USER-AGENT,AbemaTV*
@@ -191,6 +169,30 @@ DOMAIN,vod-thumb-ww-live.bbcfmt.s.llnwi.net
 DOMAIN,vs-cmaf-push-uk-live.akamaized.net
 DOMAIN-KEYWORD,bbcfmt
 DOMAIN-KEYWORD,uk-live
+## > BiliBiliHMT 哔哩哔哩 港澳台番剧
+PROCESS-NAME,com.bilibili.app.in
+PROCESS-NAME,tv.danmaku.bili
+DOMAIN-SUFFIX,acgvideo.com
+DOMAIN-SUFFIX,bilibili.com
+DOMAIN-SUFFIX,bilibili.tv
+DOMAIN-SUFFIX,p-bstarstatic.akamaized.net
+DOMAIN-SUFFIX,p.bstarstatic.com
+DOMAIN-SUFFIX,upos-bstar-mirrorakam.akamaized.net
+DOMAIN-SUFFIX,upos-bstar1-mirrorakam.akamaized.net
+DOMAIN-SUFFIX,upos-hz-mirrorakam.akamaized.net
+IP-CIDR,45.43.32.234/32,no-resolve
+IP-CIDR,103.151.150.0/23,no-resolve
+IP-CIDR,119.29.29.29/32,no-resolve
+IP-CIDR,128.1.62.200/32,no-resolve
+IP-CIDR,128.1.62.201/32,no-resolve
+IP-CIDR,150.116.92.250/32,no-resolve
+IP-CIDR,164.52.33.178/32,no-resolve
+IP-CIDR,164.52.33.182/32,no-resolve
+IP-CIDR,164.52.76.18/32,no-resolve
+IP-CIDR,203.107.1.33/32,no-resolve
+IP-CIDR,203.107.1.34/32,no-resolve
+IP-CIDR,203.107.1.65/32,no-resolve
+IP-CIDR,203.107.1.66/32,no-resolve
 ## > BoXun
 DOMAIN-SUFFIX,boxun.com
 DOMAIN-SUFFIX,bowenpress.com
