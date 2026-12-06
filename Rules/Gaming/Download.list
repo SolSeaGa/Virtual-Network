@@ -46,9 +46,6 @@ DOMAIN-SUFFIX,steampowered.com.8686c.com
 DOMAIN-SUFFIX,steamstatic.com.8686c.com
 ## >> webra Download CDN
 DOMAIN-SUFFIX,steam.cdn.webra.ru
-DOMAIN-KEYWORD,steamstore
-DOMAIN-KEYWORD,steamuserimages
-DOMAIN-KEYWORD,steambroadcast
 
 # NAME: GameDownloadCN
 # AUTHOR: blackmatrix7
