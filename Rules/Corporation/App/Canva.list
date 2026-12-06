@@ -7,11 +7,13 @@ DOMAIN-SUFFIX,canvacode.com
 DOMAIN-SUFFIX,canvastatus.com
 DOMAIN-SUFFIX,canva.sensorsdatavip.com
 
-# Affinity 
-DOMAIN-SUFFIX,affinity.studio
-DOMAIN-SUFFIX,serif.com
-
 # Canva CN
 DOMAIN-SUFFIX,canva.cn
 DOMAIN-SUFFIX,canvasite.cn
 DOMAIN-SUFFIX,canva-static.cn
+
+# Affinity 
+DOMAIN-SUFFIX,affinity.studio
+DOMAIN-SUFFIX,serif.com
+DOMAIN-SUFFIX,seriflabs.com
+DOMAIN-SUFFIX,serifservices.com
