@@ -9,7 +9,7 @@ always-real-ip = *stun*, *.lan, *.local
 skip-proxy = 127.0.0.1, 192.168.0.0/24, 10.0.0.0/8, 172.16.0.0/12, localhost, *.local, ::1, fe80::/10, fd00::/8
 
 # DNS 服务器
-dns-server = system, 223.5.5.5, 119.29.29.29
+dns-server = 223.5.5.5, 119.29.29.29
 # 加密 DNS 服务器
 encrypted-dns-server = quic://223.5.5.5, h3://223.5.5.5/dns-query, https://223.5.5.5/dns-query
 # DNS 劫持（强制接管指定 DNS 的 53 端口请求）
@@ -34,9 +34,9 @@ show-error-page-for-reject = true
 udp-policy-not-supported-behaviour = reject
 
 # HTTP 代理监听地址及端口
-http-listen = 0.0.0.0:8989
+http-listen = 0.0.0.0
 # SOCKS5 代理监听地址及端口
-socks5-listen = 0.0.0.0:9898
+socks5-listen = 0.0.0.0
 
 [Ponte]
 server-proxy-name= HK
@@ -46,7 +46,7 @@ client-proxy-name= HK
 # 人工智能
 RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Intelligence/AI-China.list,DIRECT
 RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Intelligence/AI-Google.list,JP
-RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Intelligence/AI.list,AI
+RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Intelligence/AI.list,Intelligence
 # Apple Inc.
 RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/Apple-APNS.list,APNs
 RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/Apple.list,Apple
@@ -62,26 +62,30 @@ RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/m
 RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/App/Ultra-Mobile.list,US
 # TikTok
 RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/App/TikTok.list,TW
+# Bing
+RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/App/Bing.list,Proxy
+# Canva
+RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/App/Canva.list,Proxy
 # Telegram
 RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/App/Telegram.list,Proxy
 # NVIDIA
 RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/App/NVIDIA.list,DIRECT
 
-# 国际流媒体
-RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Global-Streaming.list,Streaming
+# 海外流媒体
+RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Streaming-Global.list,Streaming
 # Google LLC
 RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/Google.list,Proxy
 # Microsoft Corporation
 RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/Microsoft.list,DIRECT
 
-# 国内 / 国外规则
+# 海外域名 & CDN 规则
 RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Global.list,Proxy
+RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Global-CDN.list,Proxy
+# 中国域名 & CDN 规则
 RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/CN.list,DIRECT
-# 国内 / 国外 CDN 规则
-RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/CDN-Global.list,Proxy
-RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/CDN-CN.list,DIRECT
+RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/CN-CDN.list,DIRECT
 # 中国 IP-ASN 规则
-RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/ASN-China.list,DIRECT
+RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/CN-ASN.list,DIRECT
 
 # 局域网地址
 RULE-SET,LAN,DIRECT
