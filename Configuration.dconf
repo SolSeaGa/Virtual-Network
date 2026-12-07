@@ -62,14 +62,14 @@ RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/m
 RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/App/Ultra-Mobile.list,US
 # TikTok
 RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/App/TikTok.list,TW
+# NVIDIA
+RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/App/NVIDIA.list,TW
 # Bing
 RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/App/Bing.list,Proxy
 # Canva
 RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/App/Canva.list,Proxy
 # Telegram
 RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/App/Telegram.list,Proxy
-# NVIDIA
-RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/App/NVIDIA.list,DIRECT
 
 # 海外流媒体
 RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Streaming-Global.list,Streaming
