@@ -45,8 +45,9 @@ client-proxy-name= HK
 [Rule]
 # 人工智能
 RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Intelligence/AI-China.list,DIRECT
-RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Intelligence/AI-Google.list,JP
+RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Intelligence/AI-Google.list,Proxy
 RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Intelligence/AI.list,Intelligence
+
 # Apple Inc.
 RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/Apple-APNS.list,APNs
 RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/Apple.list,Apple
@@ -63,7 +64,7 @@ RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/m
 # TikTok
 RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/App/TikTok.list,TW
 # NVIDIA
-RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/App/NVIDIA.list,TW
+RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/App/NVIDIA.list,DIRECT
 # Bing
 RULE-SET,https://raw.githubusercontent.com/SolSeaGa/Virtual-Network/refs/heads/main/Rules/Corporation/App/Bing.list,Proxy
 # Canva
